@@ -1,0 +1,8 @@
+Flask==2.2.5
+Flask-SQLAlchemy==2.5.1
+SQLAlchemy==1.4.54
+graphene==2.1.8
+graphene-sqlalchemy==2.3.0
+flask-graphql==2.0.1
+psycopg2-binary==2.9.10
+Flask-Cors==3.0.10
